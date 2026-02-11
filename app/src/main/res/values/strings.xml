@@ -1,0 +1,56 @@
+<resources>
+    <string name="app_name">Rent Manager</string>
+
+    <string name="tab_shops">Shops</string>
+    <string name="tab_shopkeepers">Shopkeepers</string>
+
+    <string name="add_shop">Add Shop</string>
+    <string name="add_shopkeeper">Add Shopkeeper</string>
+
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+
+    <string name="location">Location</string>
+    <string name="rent_amount">Rent Amount (BDT)</string>
+    <string name="security_amount">Security Amount (BDT)</string>
+    <string name="billing_type">Billing Type</string>
+    <string name="monthly">Monthly</string>
+    <string name="yearly">Yearly</string>
+    <string name="year_start_month">Year Start Month</string>
+
+    <string name="take_photo">Take Photo</string>
+    <string name="take_face_photo">Take Face Photo</string>
+    <string name="voter_front">Voter ID Front</string>
+    <string name="voter_back">Voter ID Back</string>
+
+    <string name="name">Name</string>
+    <string name="phone">Phone</string>
+    <string name="address">Address</string>
+
+    <string name="assign_shops">Assign Shop(s)</string>
+    <string name="assigned_shops">Assigned Shops</string>
+    <string name="release_shop">Release Shop</string>
+
+    <string name="security_paid">Security Paid (BDT)</string>
+    <string name="security_returned">Security Returned</string>
+
+    <string name="ledger">Ledger</string>
+
+    <string name="add_due">Add Due</string>
+    <string name="add_payment">Add Payment</string>
+
+    <string name="backup_restore">Backup / Restore</string>
+    <string name="export_backup">Export Backup (ZIP)</string>
+    <string name="import_backup">Import Backup (ZIP)</string>
+
+    <string name="confirm_delete_title">Type CONFIRM to delete</string>
+    <string name="confirm_delete_hint">Type CONFIRM</string>
+
+    <string name="empty_shops">No shops yet. Tap + to add.</string>
+    <string name="empty_shopkeepers">No shopkeepers yet. Tap + to add.</string>
+    <string name="empty_assignments">No rental history yet.</string>
+    <string name="empty_dues">No dues.</string>
+    <string name="empty_payments">No payments.</string>
+</resources>
